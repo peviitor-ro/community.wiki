@@ -1,4 +1,5 @@
 # peviitor.ro
+## UX/UI
 * sectiunea de motor de cautare - Apache SOLR
 * Environments: 
 -  _Production_
@@ -21,4 +22,12 @@
 - odata autentificat, se poate genera o cheie api-key 
 - daca consideri ca acest api-key este hackuit, poti sa intrii si sa generezi alta cheie
 - aceasta cheie api-key se foloseste in scrapere scrise in JMeter pentru endpoint-urile clean si update
- 
+- ne trebuie un proces prin care validam legatura dintre user si companie
+
+## admin.peviitor.ro
+- prin pagina de administrator, se poate implementa procesul de validare legatura intre user si companie 
+- se poate suspenda un user(disable)
+- un user disabled are cheia api-key invalida(nu mai poate face update si clean)
+- se poate face enable edit pentru field-ul de Numele Companiei
+- un user disabled, la logare pe dev.peviitor.ro va primi un mesaj "Cont suspendat"
+

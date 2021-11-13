@@ -39,6 +39,6 @@
     2.1 extrage titlul locului de munca, link-ul, localitatea si tara
   3. crearea listei cu locurile de munca 
   4. scrie in baza de date lista cu locurile de munca 
--scraper-ul poate fi scris si in alt limbaj de programare 
+ - scraper-ul poate fi scris si in alt limbaj de programare 
 
  

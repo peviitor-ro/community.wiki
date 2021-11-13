@@ -31,3 +31,14 @@
 - se poate face enable edit pentru field-ul de Numele Companiei
 - un user disabled, la logare pe dev.peviitor.ro va primi un mesaj "Cont suspendat"
 
+## Scraper
+- exista un template in JMeter
+- scraper-ul contine urmatorul framework: 
+  1. Clean
+  2. incarca pagina de cariere al companiei 
+    2.1 extrage titlul locului de munca, link-ul, localitatea si tara
+  3. crearea listei cu locurile de munca 
+  4. scrie in baza de date lista cu locurile de munca 
+
+
+ 

@@ -1,24 +1,22 @@
 # peviitor.ro
 ## UX/UI
-* sectiunea de motor de cautare - Apache SOLR
-* Environments: 
--  _Production_
-  [http://23.97.216.44/solr/#/](http://23.97.216.44/solr/#/)
--  _Beta_
-  [http://zimbor.go.ro/solr/#/](http://zimbor.go.ro/solr/#/)
+* secțiunea de motor de căutare - Apache SOLR
+* Environments:
+- Production http://23.97.216.44/solr/#/
+- Beta http://zimbor.go.ro/solr/#/
 
-* validarea scraper-ului se face prima data pe Beta
-* datele(locurile de munca) ajung pe Production doar dupa validarea testerului
-- v01 este scris in HTML5, CSS3, JavaScript vanilla 
-- v02 (versiunea curenta) este dezvoltat in ReactJS, Redux, HTML5, SCSS
+* validarea scraper-ului se face prima dată pe Beta
+* datele(locurile de muncă) ajung pe Production doar după validarea testerului
+* v01 este scris în HTML5, CSS3, JavaScript vanilla
+* v02 (versiunea curentă) este dezvoltat în ReactJS, Redux, HTML5, SCSS
 
  ## API 
-- este dezvoltat in php
+- este dezvoltat în php
 - suntem la versiunea 2
-- pentru a insera date in motorul de cautare este nevoie de un api-key
-- un api-key se obtine prin inregistrarea pe dev.peviitor.ro
-- endpoint-ul clean sterge toate locurile de munca pentru o anumita companie 
-- endpoint-ul update insereaza locuri de munca legate de o companie 
+- pentru a insera date în motorul de căutare este nevoie de un api-key
+- un api-key se obține prin înregistrarea pe dev.peviitor.ro
+- endpoint-ul clean șterge toate locurile de muncă pentru o anumită companie 
+- endpoint-ul update înserează locuri de muncă legate de o companie 
 
 ## dev.peviitor.ro
 - autentificarea sa face cu contul de github sau gitlab
